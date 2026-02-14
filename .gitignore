@@ -1,0 +1,8 @@
+/api.properties
+/kotlin-js-store
+**/build/
+/.kotlin
+/.idea
+/.gradle
+/gradle/wrapper/gradle-wrapper.jar
+/local.properties

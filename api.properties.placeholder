@@ -1,0 +1,5 @@
+# Place your Home Assistant API key here for acceptance tests, along with a device that uses the turn_on and turn_off service
+# Generate a long lived API key from https://<YOUR-HOME-ASSISTANT-URL>/profile/security
+ACCEPTANCE_HA_WEBSOCKET_ENDPOINT=https://<YOUR-HOME-ASSISTANT-URL>/api/websocket
+ACCEPTANCE_API_KEY=...
+ACCEPTANCE_DEVICE_ENTITY_ID=light.some.light
